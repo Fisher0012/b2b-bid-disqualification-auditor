@@ -1,0 +1,66 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-11-29",
+  "standards": [
+    {
+      "obsolete_code": "GB 50300-2001",
+      "name": "建筑工程施工质量验收统一标准",
+      "replacement": "GB 50300-2013",
+      "risk": "高危：已废止旧版验收标准"
+    },
+    {
+      "obsolete_code": "GB 50204-2002",
+      "name": "混凝土结构工程施工质量验收规范",
+      "replacement": "GB 50204-2015",
+      "risk": "高危：已废止旧版施工验收规范"
+    },
+    {
+      "obsolete_code": "GB/T 19001-2008",
+      "name": "质量管理体系要求",
+      "replacement": "GB/T 19001-2016",
+      "risk": "高危：已废止旧版质量体系标准"
+    },
+    {
+      "obsolete_code": "GB/T 24001-2004",
+      "name": "环境管理体系要求",
+      "replacement": "GB/T 24001-2016",
+      "risk": "高危：已废止旧版环境体系标准"
+    },
+    {
+      "obsolete_code": "GB/T 28001-2011",
+      "name": "职业健康安全管理体系规范",
+      "replacement": "GB/T 45001-2020",
+      "risk": "高危：已全面替换为 GB/T 45001-2020"
+    },
+    {
+      "obsolete_code": "GB 50016-2006",
+      "name": "建筑设计防火规范",
+      "replacement": "GB 50016-2014（2018年版）",
+      "risk": "高危：旧版防火规范已废止"
+    },
+    {
+      "obsolete_code": "GB/T 22239-2008",
+      "name": "信息安全技术 信息系统安全等级保护基本要求",
+      "replacement": "GB/T 22239-2019（等保2.0）",
+      "risk": "高危：软件/政企项目引用等保1.0易直接扣分或废标"
+    },
+    {
+      "obsolete_code": "GB 50174-2008",
+      "name": "电子信息系统机房设计规范",
+      "replacement": "GB 50174-2017（数据中心设计规范）",
+      "risk": "高危：机房/弱电项目旧版标准已废止"
+    },
+    {
+      "obsolete_code": "GB 50311-2007",
+      "name": "综合布线系统工程设计规范",
+      "replacement": "GB 50311-2016",
+      "risk": "高危：弱电布线旧版标准已废止"
+    },
+    {
+      "obsolete_code": "JGJ 59-99",
+      "name": "建筑施工安全检查标准",
+      "replacement": "JGJ 59-2011",
+      "risk": "高危：施工安全旧版标准已废止"
+    }
+  ]
+}
